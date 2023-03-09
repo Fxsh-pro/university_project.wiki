@@ -16,8 +16,6 @@ UseCase
 
 testCase
 
-UnitTest
-
 Cпецификация nребований
 
 
