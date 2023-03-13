@@ -4,7 +4,7 @@
     Приложение password manager, предназначенное для хранения и администрирования паролей.
 
 # Участники
- * [Никишаев Матвей](https://github.com/Fxsh-pro)
+ * [Никишаев Матвей](https://github.com/Fxsh-pro) 
  * [Медведев Клим](https://github.com/Lamardo43)
  * [Кубанов Иван](https://github.com/kimcodec)
 
