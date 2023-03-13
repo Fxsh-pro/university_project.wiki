@@ -9,13 +9,7 @@
  * [Кубанов Иван](https://github.com/kimcodec)
 
 
-Диаграмма классов для сервера 
 
-UseCase
-
-testCase
-
-Cпецификация nребований
 
 
 
